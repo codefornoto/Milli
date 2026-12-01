@@ -1403,6 +1403,9 @@
 @media(max-width:1100px){.desktop-nav{display:none}.sheet-button{margin-left:auto}}@media(max-width:680px){.brand-text{max-width:none;min-width:0}.brand-text strong{font-size:.76rem;max-width:none;line-height:1.6}.brand-logo{width:38px;height:38px}.header-inner{gap:10px}.brand{gap:9px;min-width:0}.sheet-button{font-size:.63rem;padding:0 9px;min-height:34px}.summary-grid{grid-template-columns:repeat(2,1fr)}.summary-grid article:last-child{grid-column:1/-1}.summary-card:last-child{min-height:110px}.sync-compact{flex-wrap:wrap;justify-content:end;row-gap:8px}.trend-heading{flex-direction:column;align-items:start;gap:14px}.controls-wrap{display:grid;grid-template-columns:1fr 1fr;gap:12px}.controls-wrap label{min-width:0}.controls-wrap .segmented{width:100%;min-height:40px}.filter-row{gap:10px}.filter-row label{flex:1;min-width:125px}.horizontal-bar-row{grid-template-columns:1fr 58px;gap:7px 12px}.horizontal-label{grid-column:1/-1;font-size:.75rem}.horizontal-track{height:12px}.horizontal-bars{gap:22px}.daily-controls{align-items:stretch}.daily-controls>label{flex-basis:42%}.date-separator{display:none}.daily-controls>button{flex:1;white-space:nowrap}.daily-totals{gap:12px;font-size:.7rem}.portal-line-chart{min-height:170px}.portal-line-chart text{font-size:17px}.portal-line-chart .point-label{font-size:19px}.tifo-card{padding:18px}.card-title-row .segmented{display:inline-flex;margin-top:12px}.dialog-head{padding:20px}.dialog-body{padding:15px 20px}dialog{width:calc(100% - 20px);border-radius:20px}.month-switcher{grid-template-columns:40px 1fr 40px}.portal-footer{padding-bottom:35px}.content-section{scroll-margin-top:100px}.mobile-nav{display:grid}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 .nationality-actions{display:flex;align-items:center;gap:14px;flex-wrap:wrap;justify-content:flex-end}.nationality-actions>small{font-size:.65rem;color:var(--faint)}.export-status{font-size:.7rem;color:#267f79;margin:12px 0 0}.export-status:empty{display:none}@media(max-width:680px){.nationality-actions{justify-content:flex-start;margin-top:12px}.nationality-actions>small{width:100%}}
+.summary-grid{grid-template-columns:repeat(4,1fr)}.summary-card.yesterday{background:linear-gradient(125deg,#fff,#f7fbfb)}
+@media(max-width:1100px){.summary-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:680px){.summary-grid article:last-child{grid-column:auto}.summary-card:last-child{min-height:140px}}
 </style></head><body><header class="site-header"><div class="section-wrap header-inner">
 <a class="brand" href="#top" aria-label="トップへ"><span class="brand-logo"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 83 83" aria-label="ロゴ" role="img"><g fill="#c5b37f">
 <path d="M33.07,13.29l6.56,10.85.86-.41L28.75,4.3l-.31.19.3-.15Z"/>
@@ -1444,8 +1447,9 @@
 <h1 class="sr-only">金沢駅観光案内所（外国人窓口）対応データ</h1>
 <section class="section-wrap dashboard-top" aria-label="更新状況"><div class="sync-compact"><span id="statusBadge" class="status-badge loading" role="status">読み込み中</span><p>最終データ日 <strong id="latestDate">—</strong></p><button id="reloadButton" type="button">再読み込み</button><label class="upload-label">CSV読込<input type="file" id="csvUpload" accept=".csv,text/csv" class="sr-only"></label></div></section>
 <p id="dataMessage" class="section-wrap data-message" role="status" hidden></p>
-<section class="section-wrap summary-grid" aria-label="本日・今月の案内状況">
+<section class="section-wrap summary-grid" aria-label="本日・昨日・今月の案内状況">
 <article class="summary-card today"><p>本日の案内件数</p><strong><b id="todayCount">—</b><span>件</span></strong><small><b id="todayPeople">—</b>人をご案内 <span id="todayLabel"></span></small></article>
+<article class="summary-card yesterday"><p>昨日の案内件数</p><strong><b id="yesterdayCount">—</b><span>件</span></strong><small><b id="yesterdayPeople">—</b>人をご案内 <span id="yesterdayLabel"></span></small></article>
 <article class="summary-card today"><p>本日の全体案内人数</p><strong><b id="todayPeopleMain">—</b><span>人</span></strong><small>国籍を問わず、すべての対応を集計</small></article>
 <article class="summary-card"><p>今月の全体案内人数</p><strong><b id="monthPeople">—</b><span>人</span></strong><small><b id="monthCount">—</b>件のご案内 <span id="monthLabel"></span></small></article>
 </section>
@@ -1473,7 +1477,7 @@
 <p id="dailyRangeMessage" class="range-message" role="status"></p><div class="daily-totals"><span>期間内の案内人数 <strong id="dailyTotal">—</strong> 人</span><span>記録のある日 <strong id="dailyDays">—</strong> 日</span></div><div id="dailyChart" class="daily-chart"></div><p class="trend-note">記録のない日は空欄です。0人と区別し、線をつなぎません。グラフの点から各日の値を確認できます。</p><details class="daily-details"><summary>日別の数値を一覧で見る</summary><div class="table-scroll"><table><thead><tr><th>日付</th><th>全体案内人数</th><th>案内件数</th></tr></thead><tbody id="dailyTable"></tbody></table></div></details></div>
 </section>
 </main>
-<footer class="section-wrap portal-footer"><p>金沢駅観光案内所（外国人窓口）対応データ</p><details><summary>集計について</summary><p>データは指定のスプレッドシートから取得します。「案内件数」は1行を1件、「案内人数」は「②お客様の人数」の合計です。同じ方への複数の対応を含む場合があり、実人数とは限りません。本日・今月は日本時間を基準にしています。</p><p id="qualityNote"></p><p>トレンドは案内概要と自由記述が対象です。頻出は語の延べ出現回数、特徴語は各案内を1文書とした重み付きスコアです。人数による重み付けはしません。</p><p>読み込みに失敗した場合は、このブラウザで6時間以内に取得した保存データを利用します。CSV読込にも対応しています。</p></details></footer>
+<footer class="section-wrap portal-footer"><p>金沢駅観光案内所（外国人窓口）対応データ</p><details><summary>集計について</summary><p>データは指定のスプレッドシートから取得します。「案内件数」は1行を1件、「案内人数」は「③お客様の人数」の合計です。同じ方への複数の対応を含む場合があり、実人数とは限りません。本日・今月は日本時間を基準にしています。</p><p id="qualityNote"></p><p>トレンドは案内概要と自由記述が対象です。頻出は語の延べ出現回数、特徴語は各案内を1文書とした重み付きスコアです。人数による重み付けはしません。</p><p>読み込みに失敗した場合は、このブラウザで6時間以内に取得した保存データを利用します。CSV読込にも対応しています。</p></details></footer>
 <nav class="mobile-nav" aria-label="ページ内メニュー"><a href="#history">案内履歴</a><a href="#trend">トレンド</a><a href="#monthly">月次集計</a><a href="#daily">日別推移</a></nav>
 <dialog id="keywordDialog" aria-labelledby="keywordTitle"><div class="dialog-head"><div><p class="section-kicker">KEYWORD DETAIL</p><h2 id="keywordTitle"></h2></div><button id="closeDialog" class="close-button" type="button" aria-label="閉じる">×</button></div><div class="dialog-body"><p id="keywordScope"></p><h3>月別の出現回数</h3><div id="keywordChart"></div><details><summary>月別の数値</summary><div id="keywordNumbers" class="keyword-numbers"></div></details><h3>この言葉を含む案内履歴</h3><div id="keywordRecords"></div></div></dialog>
 <script>
@@ -1514,7 +1518,49 @@ function inRange(r,from,to){return (!from||r.date>=from)&&(!to||r.date<=to);}
 function sumPeople(rows){return rows.some(r=>r.people!==null)?rows.reduce((n,r)=>n+(r.people??0),0):(rows.length?null:0);}
 function parseCsv(text){const rows=[];let row=[],field='',quoted=false;text=String(text).replace(/^\uFEFF/,'');for(let i=0;i<text.length;i++){const c=text[i],next=text[i+1];if(c==='"'&&quoted&&next==='"'){field+='"';i++;}else if(c==='"'){quoted=!quoted;}else if(c===','&&!quoted){row.push(field);field='';}else if((c==='\n'||c==='\r')&&!quoted){if(c==='\r'&&next==='\n')i++;row.push(field);if(row.some(x=>x.trim()))rows.push(row);row=[];field='';}else field+=c;}if(quoted)throw new Error('CSVの引用符が閉じられていません。');if(field||row.length){row.push(field);if(row.some(x=>x.trim()))rows.push(row);}return rows;}
 function parseTimestamp(v){v=norm(v);const m=v.match(/^(\d{4})[\/\-年](\d{1,2})[\/\-月](\d{1,2})(?:日)?(?:[ T](\d{1,2}):(\d{2})(?::(\d{2}))?)?/);if(!m)return null;const [y,mo,d]=m.slice(1,4).map(Number);const x=new Date(Date.UTC(y,mo-1,d));if(x.getUTCFullYear()!==y||x.getUTCMonth()!==mo-1||x.getUTCDate()!==d)return null;if(Number(m[4]||0)>23||Number(m[5]||0)>59||Number(m[6]||0)>59)return null;const date=[y,String(mo).padStart(2,'0'),String(d).padStart(2,'0')].join('-');return {date,time:m[4]?`${String(m[4]).padStart(2,'0')}:${m[5]}${m[6]?':'+m[6]:''}`:''};}
-function decodeRecords(text){const rows=parseCsv(text);if(!rows.length)throw new Error('CSVが空です。');const headers=rows.shift().map(norm);const expected=['タイムスタンプ','①お客様の国籍','②お客様の人数','③案内概要','④（問③でその他の場合）案内内容'];const idx=expected.map(h=>headers.indexOf(norm(h)));if(idx.some(x=>x<0))throw new Error('必要な列がありません。指定のスプレッドシートと同じ見出しのCSVを選んでください。');const quality={invalidDates:0,missingPeople:0,totalRows:rows.length};const records=[];rows.forEach((row,i)=>{const timestamp=String(row[idx[0]]||'').trim(),dt=parseTimestamp(timestamp);if(!dt){quality.invalidDates++;return;}const raw=norm(row[idx[2]]).replace(/,/g,'');const match=raw.match(/^(\d+)\s*(?:人|名)?$/);const people=match&&Number.isSafeInteger(Number(match[1]))?Number(match[1]):null;if(people===null)quality.missingPeople++;const overview=String(row[idx[3]]||'').trim();const detail=String(row[idx[4]]||'').trim();const categories=[...new Set(overview.split(/[,、\n]+/).map(x=>x.trim()).filter(Boolean))];records.push({id:i,date:dt.date,time:dt.time,timestamp,nationality:norm(row[idx[1]])||'不明',people,overview,detail,categories:categories.length?categories:['未記入'],tokens:{}});});records.sort((a,b)=>b.date.localeCompare(a.date)||b.time.localeCompare(a.time)||b.id-a.id);if(rows.length&&!records.length)throw new Error('読み取れるタイムスタンプがありません。');return {records,quality};}
+function regionFallback(value){
+ const key=norm(value).replace(/\s+/g,'').toLocaleLowerCase('ja');
+ const map=new Map([
+  ['アジア','その他アジア'],['中東','その他中東'],
+  ['ヨーロッパ','その他ヨーロッパ'],['欧州','その他ヨーロッパ'],
+  ['アフリカ','その他アフリカ'],
+  ['北米','その他北アメリカ'],['北アメリカ','その他北アメリカ'],
+  ['中南米','その他南アメリカ'],['南米','その他南アメリカ'],['南アメリカ','その他南アメリカ'],
+  ['オセアニア','その他オセアニア'],
+  ['地域不明その他','地域不明その他'],['不明','地域不明その他']
+ ]);
+ return map.get(key)||'地域不明その他';
+}
+function decodeRecords(text){
+ const rows=parseCsv(text);if(!rows.length)throw new Error('CSVが空です。');
+ const headers=rows.shift().map(norm),find=label=>headers.indexOf(norm(label));
+ const newLabels={
+  timestamp:'タイムスタンプ',region:'①お客様の地域',people:'③お客様の人数',overview:'④案内概要',detail:'⑤具体の案内内容',
+  nationalities:['②お客様の国籍（アジア）','②お客様の国籍（中東）','②お客様の国籍（ヨーロッパ）','②お客様の国籍（アフリカ）','②お客様の国籍（北米）','②お客様の国籍（中南米）','②お客様の国籍（オセアニア）']
+ };
+ const newIdx={timestamp:find(newLabels.timestamp),region:find(newLabels.region),people:find(newLabels.people),overview:find(newLabels.overview),detail:find(newLabels.detail),nationalities:newLabels.nationalities.map(find)};
+ const newSchema=[newIdx.timestamp,newIdx.region,newIdx.people,newIdx.overview,newIdx.detail,...newIdx.nationalities].every(index=>index>=0);
+ const legacyLabels=['タイムスタンプ','①お客様の国籍','②お客様の人数','③案内概要','④（問③でその他の場合）案内内容'];
+ const legacyIdx=legacyLabels.map(find),legacySchema=legacyIdx.every(index=>index>=0);
+ if(!newSchema&&!legacySchema)throw new Error('必要な列がありません。指定のスプレッドシートと同じ見出しのCSVを選んでください。');
+ const quality={invalidDates:0,missingPeople:0,totalRows:rows.length},records=[];
+ rows.forEach((row,i)=>{
+  const timestamp=String(row[newSchema?newIdx.timestamp:legacyIdx[0]]||'').trim(),dt=parseTimestamp(timestamp);if(!dt){quality.invalidDates++;return;}
+  const peopleIndex=newSchema?newIdx.people:legacyIdx[2],raw=norm(row[peopleIndex]).replace(/,/g,''),match=raw.match(/^(\d+)\s*(?:人|名)?$/);
+  const people=match&&Number.isSafeInteger(Number(match[1]))?Number(match[1]):null;if(people===null)quality.missingPeople++;
+  let nationality;
+  if(newSchema){
+   const region=norm(row[newIdx.region]),selected=newIdx.nationalities.map(index=>norm(row[index])).find(Boolean)||'';
+   nationality=selected&&!['その他','不明','未記入'].includes(selected)?selected:regionFallback(region);
+  }else nationality=norm(row[legacyIdx[1]])||'不明';
+  const overview=String(row[newSchema?newIdx.overview:legacyIdx[3]]||'').trim(),detail=String(row[newSchema?newIdx.detail:legacyIdx[4]]||'').trim();
+  const categories=[...new Set(overview.split(/[,、\n]+/).map(x=>x.trim()).filter(Boolean))];
+  records.push({id:i,date:dt.date,time:dt.time,timestamp,nationality,people,overview,detail,categories:categories.length?categories:['未記入'],tokens:{}});
+ });
+ records.sort((a,b)=>b.date.localeCompare(a.date)||b.time.localeCompare(a.time)||b.id-a.id);
+ if(rows.length&&!records.length)throw new Error('読み取れるタイムスタンプがありません。');
+ return {records,quality};
+}
 function setStatus(type,label){$('statusBadge').className='status-badge '+(type==='live'?'':type);$('statusBadge').textContent=label;}
 function message(text){$('dataMessage').textContent=text;$('dataMessage').hidden=!text;}
 function acceptData(decoded,status,label){state.records=decoded.records;state.quality=decoded.quality;state.ready=true;state.tokenVersion++;setStatus(status,label);$('latestDate').textContent=readableDate(state.records[0]?.date);const countries=[...new Set(state.records.map(r=>r.nationality))].sort((a,b)=>a.localeCompare(b,'ja'));const prev=$('historyNationality').value;$('historyNationality').innerHTML='<option value="">すべて</option>'+countries.map(n=>`<option value="${esc(n)}">${esc(n)}</option>`).join('');if(countries.includes(prev))$('historyNationality').value=prev;state.limit=50;renderAll();tokenizeRecords();}
@@ -1608,7 +1654,7 @@ function downloadNationalityCsv(){
 }
 
 function renderUnavailable(){for(const id of ['historyList','wordCloud','rankingList','nationalityBars','categoryBars','dailyChart'])$(id).innerHTML='<div class="empty-state">データを読み込めていません。</div>';}
-function renderSummary(){const rows=state.records,day=rows.filter(r=>r.date===today),month=rows.filter(r=>r.date.slice(0,7)===today.slice(0,7));$('todayCount').textContent=fmt(day.length);$('todayPeople').textContent=fmt(sumPeople(day));$('todayPeopleMain').textContent=fmt(sumPeople(day));$('monthPeople').textContent=fmt(sumPeople(month));$('monthCount').textContent=fmt(month.length);$('todayLabel').textContent=readableDate(today);$('monthLabel').textContent=today.slice(0,7).replace('-','/');const q=state.quality;$('qualityNote').textContent=`取得したデータ：${q.totalRows}行。日付を読み取れない${q.invalidDates}行は集計対象外。人数が未記入・不正な${q.missingPeople}件は人数の合算から除外し、案内件数には含めます。${q.missingPeople?'各人数は入力済み分の合計です。':''}`;if(q.invalidDates||q.missingPeople)message(`入力データの確認：日付を読み取れない行 ${q.invalidDates}件、人数が未記入・不正な案内 ${q.missingPeople}件。人数は入力済み分の合計です。`);}
+function renderSummary(){const rows=state.records,yesterdayDate=shiftDay(today,-1),day=rows.filter(r=>r.date===today),yesterday=rows.filter(r=>r.date===yesterdayDate),month=rows.filter(r=>r.date.slice(0,7)===today.slice(0,7));$('todayCount').textContent=fmt(day.length);$('todayPeople').textContent=fmt(sumPeople(day));$('todayPeopleMain').textContent=fmt(sumPeople(day));$('yesterdayCount').textContent=fmt(yesterday.length);$('yesterdayPeople').textContent=fmt(sumPeople(yesterday));$('monthPeople').textContent=fmt(sumPeople(month));$('monthCount').textContent=fmt(month.length);$('todayLabel').textContent=readableDate(today);$('yesterdayLabel').textContent=readableDate(yesterdayDate);$('monthLabel').textContent=today.slice(0,7).replace('-','/');const q=state.quality;$('qualityNote').textContent=`取得したデータ：${q.totalRows}行。日付を読み取れない${q.invalidDates}行は集計対象外。人数が未記入・不正な${q.missingPeople}件は人数の合算から除外し、案内件数には含めます。${q.missingPeople?'各人数は入力済み分の合計です。':''}`;if(q.invalidDates||q.missingPeople)message(`入力データの確認：日付を読み取れない行 ${q.invalidDates}件、人数が未記入・不正な案内 ${q.missingPeople}件。人数は入力済み分の合計です。`);}
 function recordMarkup(r){return `<article class="history-item"><div class="history-tags"><span class="tag date">${esc(readableDate(r.date))}${r.time?' '+esc(r.time):''}</span><span class="tag">${esc(r.nationality)}</span><span class="tag">${r.people===null?'人数未記入':fmt(r.people)+'人'}</span></div><p>${esc(r.overview||'案内概要の記入なし')}</p>${r.detail?`<div class="free-text"><span>自由記述</span><p>${esc(r.detail)}</p></div>`:''}</article>`;}
 function renderHistory(){const from=$('historyFrom').value,to=$('historyTo').value,query=norm($('searchInput').value).toLowerCase(),nationality=$('historyNationality').value;if(from&&to&&from>to){$('historyList').innerHTML='<div class="empty-state">開始日は終了日以前に設定してください。</div>';$('historyCount').textContent='—';$('historyMore').hidden=true;return;}const rows=state.records.filter(r=>inRange(r,from,to)&&(!nationality||r.nationality===nationality)&&(!query||norm([r.overview,r.detail,r.nationality].join(' ')).toLowerCase().includes(query)));$('historyCount').textContent=fmt(rows.length);$('historyList').innerHTML=rows.length?rows.slice(0,state.limit).map(recordMarkup).join(''):'<div class="empty-state">条件に該当する案内はありません。</div>';$('historyMore').hidden=rows.length<=state.limit;}
 function aggregate(rows,field,people=false){const map=new Map();for(const r of rows){for(const k of Array.isArray(r[field])?r[field]:[r[field]]){if(!map.has(k))map.set(k,{label:k,value:people?null:0,count:0,missing:0});const group=map.get(k);group.count++;if(people&&r.people===null)group.missing++;else group.value=(group.value??0)+(people?r.people:1);}}return [...map.values()].sort((a,b)=>(b.value??-1)-(a.value??-1)||a.label.localeCompare(b.label,'ja'));}
