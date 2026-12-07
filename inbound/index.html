@@ -635,21 +635,32 @@
                     </div>
 
                     <div className="bg-white rounded-xl border border-slate-200 p-6 shadow-sm">
-                        <div className="flex flex-wrap justify-between items-start mb-6 gap-4">
-                            <div>
-                                <span className="text-xs font-bold px-2.5 py-1 bg-slate-100 text-slate-500 rounded border border-slate-200 mb-2 inline-block">
-                                    {market.region_ja}
-                                </span>
-                                <h2 className="text-3xl font-bold text-slate-800 flex items-center gap-3">
-                                    {market.name_ja}
-                                </h2>
-                            </div>
+                        <div className="mb-6 grid grid-cols-[minmax(0,1fr)_auto] items-center gap-x-3 gap-y-2">
+                            <span className="col-start-1 row-start-1 justify-self-start rounded border border-slate-200 bg-slate-100 px-2.5 py-1 text-xs font-bold text-slate-500">
+                                {market.region_ja}
+                            </span>
+
+                            <h2 className="col-start-1 row-start-2 text-3xl font-bold text-slate-800">
+                                {market.name_ja}
+                            </h2>
+
                             {market.record?.month_record && (
-                                <div className="bg-teal-50 text-teal-700 border border-teal-200 text-xs font-bold px-3 py-1.5 rounded-lg flex items-center shadow-sm">
-                                    <div className="text-teal-500 mr-1.5"><Icons.Trophy /></div>
+                                <div className="col-start-2 row-start-1 flex items-center justify-self-end rounded-lg border border-teal-200 bg-teal-50 px-3 py-1.5 text-xs font-bold text-teal-700 shadow-sm">
+                                    <div className="mr-1.5 text-teal-500"><Icons.Trophy /></div>
                                     {market.record.record_note_ja}
                                 </div>
                             )}
+
+                            <a
+                                href="https://inbound-data.and-d.co.jp/pref/17/"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                className="col-start-2 row-start-2 inline-flex items-center gap-1.5 justify-self-end whitespace-nowrap rounded-md px-2 py-1.5 text-xs font-bold text-teal-700 underline underline-offset-2 transition-colors hover:bg-teal-50 hover:text-teal-900 focus-visible:ring-2 focus-visible:ring-teal-500"
+                            >
+                                国別消費単価
+                                <i className="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                                <span className="sr-only">（新しいタブで開きます）</span>
+                            </a>
                         </div>
 
                         <div className="flex flex-wrap gap-4 mb-6">
