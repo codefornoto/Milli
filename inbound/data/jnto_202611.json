@@ -1,0 +1,1513 @@
+{
+  "schema_version": "1.1.0",
+  "dataset_type": "jnto_monthly_visitor_arrivals_country_status",
+  "report": {
+    "source_name_ja": "日本政府観光局（JNTO）",
+    "source_name_en": "Japan National Tourism Organization",
+    "report_title_ja": "訪日外客数（2026年11月推計値）",
+    "published_date": "2026-12-16",
+    "data_month": "2026-11",
+    "data_year": 2026,
+    "data_month_number": 11,
+    "as_of_date": "2026-12-09",
+    "primary_comparison": {
+      "type": "year_over_year",
+      "base_year": 2025,
+      "target_year": 2026,
+      "label_ja": "前年同月比"
+    },
+    "notes_ja": [
+      "国・地域別表では2025年は確定値、2026年は推計値。全国の月別表では、2026年1～9月が暫定値、10～11月が推計値。",
+      "11月として過去最多の17市場は韓国、台湾、マレーシア、インドネシア、フィリピン、インド、豪州、米国、メキシコ、英国、フランス、ドイツ、イタリア、スペイン、ロシア、北欧地域、中東地域。",
+      "韓国、台湾、フランス、スペイン、ロシア、北欧地域、中東地域の7市場が暦年の従来最多を1～11月累計で新たに更新した。インドとメキシコは10月時点で更新済み。",
+      "北欧地域はスウェーデン、デンマーク、ノルウェー、フィンランド。中東地域はイスラエル、トルコ、GCC6か国（サウジアラビア、UAE、バーレーン、オマーン、カタール、クウェート）。",
+      "市場概況の補足情報は2026年12月9日時点。増便は前年同月に比べた既存路線の便数増、復便は運休路線の再開、新規就航は新路線の運航開始を指す。",
+      "全国表の括弧内は訪日外客のうち観光客に該当する人数。訪日外客総数とは別集計。",
+      "原資料の出国日本人数は法務省の統計を転載。11月は1,295,800人（前年同月比2.6%減）、1～11月は13,774,000人（前年同期比2.6%増）。訪日外客数とは別集計。",
+      "月別推移図はコロナ禍で訪日が大きく減った2020～2022年を除く。2019年7月以降は日韓関係などを背景とした韓国からの訪日減に留意。",
+      "出典：日本政府観光局（JNTO）報道発表資料（https://www.jnto.go.jp/news/_files/20261216_1615.pdf）。"
+    ],
+    "definition_ja": "訪日外客数は法務省集計による出入国管理統計に基づき算出する。外国人正規入国者から日本を主たる居住国とする永住者等を除き、寄港地上陸、通過上陸、船舶観光上陸の外国人を加えた人数。駐在員とその家族、留学生等の入国者・再入国者を含み、乗員は含まない。"
+  },
+  "overall": {
+    "visitor_arrivals": {
+      "month": {
+        "period": "2026-11",
+        "current_year": 2026,
+        "current_value": 3623300,
+        "comparison_year": 2025,
+        "comparison_value": 3517659,
+        "change_pct_vs_comparison_year": 3.0,
+        "comparison_type": "year_over_year",
+        "data_status": "preliminary_estimate"
+      },
+      "cumulative": {
+        "period": "2026-01_2026-11",
+        "current_year": 2026,
+        "current_value": 38266500,
+        "comparison_year": 2025,
+        "comparison_value": 39065510,
+        "change_pct_vs_comparison_year": -2.0,
+        "comparison_type": "year_over_year",
+        "data_status": "preliminary_estimate"
+      }
+    },
+    "headline_summary_ja": "2026年11月の訪日外客数は3,623,300人（前年同月比3.0%増）で、11月として過去最多。17市場で11月の最多を記録した。1～11月累計は38,266,500人（前年同期比2.0%減）。",
+    "overall_context_ja": [
+      "10月に続く紅葉シーズンと、東南アジアの一部市場の祝日需要が訪日を下支えした。",
+      "韓国の1～11月累計は10,266,200人。2025年の年間最多を超え、単独市場として初めて1,000万人を突破した。",
+      "台湾・フランスなど7市場が、1～11月累計で従来の年間最多を新たに更新した。インドとメキシコは10月時点で更新済み。",
+      "JNTOは2026年3月策定の第5次観光立国推進基本計画に沿い、リピーターを含む旅行者数、旅行消費額、地方部の延べ宿泊者数などの目標に向けて市場分析とプロモーションを進める。"
+    ],
+    "common_market_conditions_ja": [
+      "多くの市場で円安傾向が続く。",
+      "中東情勢を背景とする航空券価格上昇が、タイ、インドネシア、ベトナムについて言及された。",
+      "欧州ではウクライナ情勢を受けた飛行経路の変更で所要時間が延び、訪日旅行の懸念材料となっている。"
+    ]
+  },
+  "markets": [
+    {
+      "market_key": "KR",
+      "name_ja": "韓国",
+      "name_en": "South Korea",
+      "region_ja": "東アジア",
+      "region_en": "East Asia",
+      "is_region_aggregate": false,
+      "visitor_arrivals": {
+        "month": {
+          "period": "2026-11",
+          "current_year": 2026,
+          "current_value": 967700,
+          "comparison_year": 2025,
+          "comparison_value": 824567,
+          "change_pct_vs_comparison_year": 17.4,
+          "comparison_type": "year_over_year",
+          "share_of_total_current_pct": 26.71,
+          "data_status": "preliminary_estimate"
+        },
+        "cumulative": {
+          "period": "2026-01_2026-11",
+          "current_year": 2026,
+          "current_value": 10266200,
+          "comparison_year": 2025,
+          "comparison_value": 8485472,
+          "change_pct_vs_comparison_year": 21.0,
+          "comparison_type": "year_over_year",
+          "share_of_total_current_pct": 26.83,
+          "data_status": "preliminary_estimate"
+        }
+      },
+      "record": {
+        "april_record": false,
+        "month_record": true,
+        "all_time_monthly_record": false,
+        "record_note_ja": "11月として過去最高、1～11月累計で従来の年間最多を更新"
+      },
+      "market_context": {
+        "status_summary_ja": "11月は967,700人（前年同月比17.4%増）。訪日人気と座席供給の増加が続き、累計は単独市場として初の1,000万人超えとなった。11月として過去最多。",
+        "positive_drivers_ja": [
+          "訪日人気の継続",
+          "航空座席数の増加"
+        ],
+        "constraints_ja": [],
+        "aviation_updates_ja": [
+          "航空座席数の増加"
+        ],
+        "demand_events_ja": [],
+        "policy_or_regulation_notes_ja": [],
+        "special_notes_ja": [
+          "1～11月累計は10,266,200人。2025年の年間最多9,459,711人を超え、単独市場初の1,000万人超え。"
+        ]
+      },
+      "dashboard_tags": [
+        "record_high",
+        "moderate_growth",
+        "aviation_increase",
+        "continued_japan_popularity"
+      ]
+    },
+    {
+      "market_key": "CN",
+      "name_ja": "中国",
+      "name_en": "China",
+      "region_ja": "東アジア",
+      "region_en": "East Asia",
+      "is_region_aggregate": false,
+      "visitor_arrivals": {
+        "month": {
+          "period": "2026-11",
+          "current_year": 2026,
+          "current_value": 340400,
+          "comparison_year": 2025,
+          "comparison_value": 562184,
+          "change_pct_vs_comparison_year": -39.5,
+          "comparison_type": "year_over_year",
+          "share_of_total_current_pct": 9.39,
+          "data_status": "preliminary_estimate"
+        },
+        "cumulative": {
+          "period": "2026-01_2026-11",
+          "current_year": 2026,
+          "current_value": 4055700,
+          "comparison_year": 2025,
+          "comparison_value": 8765496,
+          "change_pct_vs_comparison_year": -53.7,
+          "comparison_type": "year_over_year",
+          "share_of_total_current_pct": 10.60,
+          "data_status": "preliminary_estimate"
+        }
+      },
+      "record": {
+        "april_record": false,
+        "month_record": false,
+        "all_time_monthly_record": false,
+        "record_note_ja": null
+      },
+      "market_context": {
+        "status_summary_ja": "11月は340,400人（前年同月比39.5%減）。中国政府の対日渡航注意喚起が続くなか、訪日需要が落ち着く時期と減便が重なった。",
+        "positive_drivers_ja": [],
+        "constraints_ja": [
+          "訪日需要が落ち着く時期",
+          "航空便の減便"
+        ],
+        "aviation_updates_ja": [
+          "航空便の減便"
+        ],
+        "demand_events_ja": [],
+        "policy_or_regulation_notes_ja": [
+          "中国政府が2025年11月以降、対日渡航を避けるよう繰り返し注意喚起"
+        ],
+        "special_notes_ja": []
+      },
+      "dashboard_tags": [
+        "severe_decline",
+        "seat_capacity_decline",
+        "regulatory_constraint"
+      ]
+    },
+    {
+      "market_key": "TW",
+      "name_ja": "台湾",
+      "name_en": "Taiwan",
+      "region_ja": "東アジア",
+      "region_en": "East Asia",
+      "is_region_aggregate": false,
+      "visitor_arrivals": {
+        "month": {
+          "period": "2026-11",
+          "current_year": 2026,
+          "current_value": 600700,
+          "comparison_year": 2025,
+          "comparison_value": 542389,
+          "change_pct_vs_comparison_year": 10.8,
+          "comparison_type": "year_over_year",
+          "share_of_total_current_pct": 16.58,
+          "data_status": "preliminary_estimate"
+        },
+        "cumulative": {
+          "period": "2026-01_2026-11",
+          "current_year": 2026,
+          "current_value": 7232900,
+          "comparison_year": 2025,
+          "comparison_value": 6175015,
+          "change_pct_vs_comparison_year": 17.1,
+          "comparison_type": "year_over_year",
+          "share_of_total_current_pct": 18.90,
+          "data_status": "preliminary_estimate"
+        }
+      },
+      "record": {
+        "april_record": false,
+        "month_record": true,
+        "all_time_monthly_record": false,
+        "record_note_ja": "11月として過去最高、1～11月累計で従来の年間最多を更新"
+      },
+      "market_context": {
+        "status_summary_ja": "11月は600,700人（前年同月比10.8%増）。根強い訪日人気に航空座席の増加が加わった。11月として過去最多。",
+        "positive_drivers_ja": [
+          "訪日人気の継続",
+          "航空座席数の増加"
+        ],
+        "constraints_ja": [],
+        "aviation_updates_ja": [
+          "航空座席数の増加"
+        ],
+        "demand_events_ja": [],
+        "policy_or_regulation_notes_ja": [],
+        "special_notes_ja": [
+          "1～11月累計で従来の年間最多を更新。"
+        ]
+      },
+      "dashboard_tags": [
+        "record_high",
+        "moderate_growth",
+        "aviation_increase",
+        "continued_japan_popularity"
+      ]
+    },
+    {
+      "market_key": "HK",
+      "name_ja": "香港",
+      "name_en": "Hong Kong",
+      "region_ja": "東アジア",
+      "region_en": "East Asia",
+      "is_region_aggregate": false,
+      "visitor_arrivals": {
+        "month": {
+          "period": "2026-11",
+          "current_year": 2026,
+          "current_value": 218200,
+          "comparison_year": 2025,
+          "comparison_value": 207633,
+          "change_pct_vs_comparison_year": 5.1,
+          "comparison_type": "year_over_year",
+          "share_of_total_current_pct": 6.02,
+          "data_status": "preliminary_estimate"
+        },
+        "cumulative": {
+          "period": "2026-01_2026-11",
+          "current_year": 2026,
+          "current_value": 2383900,
+          "comparison_year": 2025,
+          "comparison_value": 2226266,
+          "change_pct_vs_comparison_year": 7.1,
+          "comparison_type": "year_over_year",
+          "share_of_total_current_pct": 6.23,
+          "data_status": "preliminary_estimate"
+        }
+      },
+      "record": {
+        "april_record": false,
+        "month_record": false,
+        "all_time_monthly_record": false,
+        "record_note_ja": null
+      },
+      "market_context": {
+        "status_summary_ja": "11月は218,200人（前年同月比5.1%増）。訪日人気と座席の増加に加え、クルーズ船の寄港も追い風になった。",
+        "positive_drivers_ja": [
+          "訪日人気の継続",
+          "航空座席数の増加",
+          "クルーズ船の寄港"
+        ],
+        "constraints_ja": [],
+        "aviation_updates_ja": [
+          "航空座席数の増加"
+        ],
+        "demand_events_ja": [],
+        "policy_or_regulation_notes_ja": [],
+        "special_notes_ja": []
+      },
+      "dashboard_tags": [
+        "moderate_growth",
+        "aviation_increase",
+        "continued_japan_popularity"
+      ]
+    },
+    {
+      "market_key": "TH",
+      "name_ja": "タイ",
+      "name_en": "Thailand",
+      "region_ja": "東南アジア・南アジア",
+      "region_en": "Southeast and South Asia",
+      "is_region_aggregate": false,
+      "visitor_arrivals": {
+        "month": {
+          "period": "2026-11",
+          "current_year": 2026,
+          "current_value": 105100,
+          "comparison_year": 2025,
+          "comparison_value": 117396,
+          "change_pct_vs_comparison_year": -10.5,
+          "comparison_type": "year_over_year",
+          "share_of_total_current_pct": 2.90,
+          "data_status": "preliminary_estimate"
+        },
+        "cumulative": {
+          "period": "2026-01_2026-11",
+          "current_year": 2026,
+          "current_value": 1073900,
+          "comparison_year": 2025,
+          "comparison_value": 1059094,
+          "change_pct_vs_comparison_year": 1.4,
+          "comparison_type": "year_over_year",
+          "share_of_total_current_pct": 2.81,
+          "data_status": "preliminary_estimate"
+        }
+      },
+      "record": {
+        "april_record": false,
+        "month_record": false,
+        "all_time_monthly_record": false,
+        "record_note_ja": null
+      },
+      "market_context": {
+        "status_summary_ja": "11月は105,100人（前年同月比10.5%減）。航空券の値上がりと中国旅行の根強い人気が影響したとJNTOはみている。",
+        "positive_drivers_ja": [],
+        "constraints_ja": [
+          "中東情勢による航空券価格の上昇",
+          "中国旅行の根強い人気"
+        ],
+        "aviation_updates_ja": [],
+        "demand_events_ja": [],
+        "policy_or_regulation_notes_ja": [],
+        "special_notes_ja": []
+      },
+      "dashboard_tags": [
+        "decline",
+        "geopolitical_risk"
+      ]
+    },
+    {
+      "market_key": "SG",
+      "name_ja": "シンガポール",
+      "name_en": "Singapore",
+      "region_ja": "東南アジア・南アジア",
+      "region_en": "Southeast and South Asia",
+      "is_region_aggregate": false,
+      "visitor_arrivals": {
+        "month": {
+          "period": "2026-11",
+          "current_year": 2026,
+          "current_value": 94100,
+          "comparison_year": 2025,
+          "comparison_value": 89393,
+          "change_pct_vs_comparison_year": 5.3,
+          "comparison_type": "year_over_year",
+          "share_of_total_current_pct": 2.60,
+          "data_status": "preliminary_estimate"
+        },
+        "cumulative": {
+          "period": "2026-01_2026-11",
+          "current_year": 2026,
+          "current_value": 639900,
+          "comparison_year": 2025,
+          "comparison_value": 585605,
+          "change_pct_vs_comparison_year": 9.3,
+          "comparison_type": "year_over_year",
+          "share_of_total_current_pct": 1.67,
+          "data_status": "preliminary_estimate"
+        }
+      },
+      "record": {
+        "april_record": false,
+        "month_record": false,
+        "all_time_monthly_record": false,
+        "record_note_ja": null
+      },
+      "market_context": {
+        "status_summary_ja": "11月は94,100人（前年同月比5.3%増）。祝日と学校休暇による需要に、那覇便の再開などによる供給増が重なった。",
+        "positive_drivers_ja": [
+          "訪日人気の継続",
+          "航空座席数の増加"
+        ],
+        "constraints_ja": [],
+        "aviation_updates_ja": [
+          "シンガポール～那覇線の運航再開（2025年12月）"
+        ],
+        "demand_events_ja": [
+          "祝日",
+          "学校休暇"
+        ],
+        "policy_or_regulation_notes_ja": [],
+        "special_notes_ja": []
+      },
+      "dashboard_tags": [
+        "moderate_growth",
+        "aviation_increase",
+        "route_resumption",
+        "holiday_effect",
+        "continued_japan_popularity"
+      ]
+    },
+    {
+      "market_key": "MY",
+      "name_ja": "マレーシア",
+      "name_en": "Malaysia",
+      "region_ja": "東南アジア・南アジア",
+      "region_en": "Southeast and South Asia",
+      "is_region_aggregate": false,
+      "visitor_arrivals": {
+        "month": {
+          "period": "2026-11",
+          "current_year": 2026,
+          "current_value": 98800,
+          "comparison_year": 2025,
+          "comparison_value": 71161,
+          "change_pct_vs_comparison_year": 38.8,
+          "comparison_type": "year_over_year",
+          "share_of_total_current_pct": 2.73,
+          "data_status": "preliminary_estimate"
+        },
+        "cumulative": {
+          "period": "2026-01_2026-11",
+          "current_year": 2026,
+          "current_value": 626400,
+          "comparison_year": 2025,
+          "comparison_value": 535993,
+          "change_pct_vs_comparison_year": 16.9,
+          "comparison_type": "year_over_year",
+          "share_of_total_current_pct": 1.64,
+          "data_status": "preliminary_estimate"
+        }
+      },
+      "record": {
+        "april_record": false,
+        "month_record": true,
+        "all_time_monthly_record": false,
+        "record_note_ja": "11月として過去最高"
+      },
+      "market_context": {
+        "status_summary_ja": "11月は98,800人（前年同月比38.8%増）。祝日と一部地域の学校休暇に加え、クアラルンプール発の成田便・福岡便で供給が拡大した。11月として過去最多。",
+        "positive_drivers_ja": [
+          "訪日人気の継続",
+          "航空座席数の増加"
+        ],
+        "constraints_ja": [],
+        "aviation_updates_ja": [
+          "クアラルンプール～成田線の増便（2026年10月）",
+          "クアラルンプール～福岡線の運航再開（2026年9月）"
+        ],
+        "demand_events_ja": [
+          "祝日",
+          "一部地域の学校休暇"
+        ],
+        "policy_or_regulation_notes_ja": [],
+        "special_notes_ja": []
+      },
+      "dashboard_tags": [
+        "record_high",
+        "strong_growth",
+        "aviation_increase",
+        "route_resumption",
+        "holiday_effect",
+        "continued_japan_popularity"
+      ]
+    },
+    {
+      "market_key": "ID",
+      "name_ja": "インドネシア",
+      "name_en": "Indonesia",
+      "region_ja": "東南アジア・南アジア",
+      "region_en": "Southeast and South Asia",
+      "is_region_aggregate": false,
+      "visitor_arrivals": {
+        "month": {
+          "period": "2026-11",
+          "current_year": 2026,
+          "current_value": 59100,
+          "comparison_year": 2025,
+          "comparison_value": 56432,
+          "change_pct_vs_comparison_year": 4.7,
+          "comparison_type": "year_over_year",
+          "share_of_total_current_pct": 1.63,
+          "data_status": "preliminary_estimate"
+        },
+        "cumulative": {
+          "period": "2026-01_2026-11",
+          "current_year": 2026,
+          "current_value": 611500,
+          "comparison_year": 2025,
+          "comparison_value": 558899,
+          "change_pct_vs_comparison_year": 9.4,
+          "comparison_type": "year_over_year",
+          "share_of_total_current_pct": 1.60,
+          "data_status": "preliminary_estimate"
+        }
+      },
+      "record": {
+        "april_record": false,
+        "month_record": true,
+        "all_time_monthly_record": false,
+        "record_note_ja": "11月として過去最高"
+      },
+      "market_context": {
+        "status_summary_ja": "11月は59,100人（前年同月比4.7%増）。航空券の値上がりがあったものの、日本旅行の人気が続いた。11月として過去最多。",
+        "positive_drivers_ja": [
+          "訪日人気の継続"
+        ],
+        "constraints_ja": [
+          "中東情勢による航空券価格の上昇"
+        ],
+        "aviation_updates_ja": [],
+        "demand_events_ja": [],
+        "policy_or_regulation_notes_ja": [],
+        "special_notes_ja": []
+      },
+      "dashboard_tags": [
+        "record_high",
+        "geopolitical_risk",
+        "continued_japan_popularity"
+      ]
+    },
+    {
+      "market_key": "PH",
+      "name_ja": "フィリピン",
+      "name_en": "Philippines",
+      "region_ja": "東南アジア・南アジア",
+      "region_en": "Southeast and South Asia",
+      "is_region_aggregate": false,
+      "visitor_arrivals": {
+        "month": {
+          "period": "2026-11",
+          "current_year": 2026,
+          "current_value": 106000,
+          "comparison_year": 2025,
+          "comparison_value": 92011,
+          "change_pct_vs_comparison_year": 15.2,
+          "comparison_type": "year_over_year",
+          "share_of_total_current_pct": 2.93,
+          "data_status": "preliminary_estimate"
+        },
+        "cumulative": {
+          "period": "2026-01_2026-11",
+          "current_year": 2026,
+          "current_value": 796800,
+          "comparison_year": 2025,
+          "comparison_value": 769466,
+          "change_pct_vs_comparison_year": 3.6,
+          "comparison_type": "year_over_year",
+          "share_of_total_current_pct": 2.08,
+          "data_status": "preliminary_estimate"
+        }
+      },
+      "record": {
+        "april_record": false,
+        "month_record": true,
+        "all_time_monthly_record": false,
+        "record_note_ja": "11月として過去最高"
+      },
+      "market_context": {
+        "status_summary_ja": "11月は106,000人（前年同月比15.2%増）。マニラ首都圏の特別休日や祝日が、根強い訪日需要を後押しした。11月として過去最多。",
+        "positive_drivers_ja": [
+          "訪日人気の継続"
+        ],
+        "constraints_ja": [],
+        "aviation_updates_ja": [],
+        "demand_events_ja": [
+          "マニラ首都圏の特別休日",
+          "祝日"
+        ],
+        "policy_or_regulation_notes_ja": [],
+        "special_notes_ja": []
+      },
+      "dashboard_tags": [
+        "record_high",
+        "moderate_growth",
+        "holiday_effect",
+        "continued_japan_popularity"
+      ]
+    },
+    {
+      "market_key": "VN",
+      "name_ja": "ベトナム",
+      "name_en": "Vietnam",
+      "region_ja": "東南アジア・南アジア",
+      "region_en": "Southeast and South Asia",
+      "is_region_aggregate": false,
+      "visitor_arrivals": {
+        "month": {
+          "period": "2026-11",
+          "current_year": 2026,
+          "current_value": 49600,
+          "comparison_year": 2025,
+          "comparison_value": 51850,
+          "change_pct_vs_comparison_year": -4.3,
+          "comparison_type": "year_over_year",
+          "share_of_total_current_pct": 1.37,
+          "data_status": "preliminary_estimate"
+        },
+        "cumulative": {
+          "period": "2026-01_2026-11",
+          "current_year": 2026,
+          "current_value": 649600,
+          "comparison_year": 2025,
+          "comparison_value": 634898,
+          "change_pct_vs_comparison_year": 2.3,
+          "comparison_type": "year_over_year",
+          "share_of_total_current_pct": 1.70,
+          "data_status": "preliminary_estimate"
+        }
+      },
+      "record": {
+        "april_record": false,
+        "month_record": false,
+        "all_time_monthly_record": false,
+        "record_note_ja": null
+      },
+      "market_context": {
+        "status_summary_ja": "11月は49,600人（前年同月比4.3%減）。静岡への新路線は追い風だった一方、航空券の値上がりや中国旅行の人気が影響した。",
+        "positive_drivers_ja": [
+          "静岡への路線開設"
+        ],
+        "constraints_ja": [
+          "中東情勢による航空券価格の上昇",
+          "中国旅行の根強い人気"
+        ],
+        "aviation_updates_ja": [
+          "ハノイ～静岡線の新規就航（2026年4月）"
+        ],
+        "demand_events_ja": [],
+        "policy_or_regulation_notes_ja": [],
+        "special_notes_ja": [
+          "留学・技能実習などを含む「その他客」が多い市場。"
+        ]
+      },
+      "dashboard_tags": [
+        "decline",
+        "new_route",
+        "geopolitical_risk"
+      ]
+    },
+    {
+      "market_key": "IN",
+      "name_ja": "インド",
+      "name_en": "India",
+      "region_ja": "東南アジア・南アジア",
+      "region_en": "Southeast and South Asia",
+      "is_region_aggregate": false,
+      "visitor_arrivals": {
+        "month": {
+          "period": "2026-11",
+          "current_year": 2026,
+          "current_value": 41100,
+          "comparison_year": 2025,
+          "comparison_value": 28946,
+          "change_pct_vs_comparison_year": 42.0,
+          "comparison_type": "year_over_year",
+          "share_of_total_current_pct": 1.13,
+          "data_status": "preliminary_estimate"
+        },
+        "cumulative": {
+          "period": "2026-01_2026-11",
+          "current_year": 2026,
+          "current_value": 361500,
+          "comparison_year": 2025,
+          "comparison_value": 291808,
+          "change_pct_vs_comparison_year": 23.9,
+          "comparison_type": "year_over_year",
+          "share_of_total_current_pct": 0.94,
+          "data_status": "preliminary_estimate"
+        }
+      },
+      "record": {
+        "april_record": false,
+        "month_record": true,
+        "all_time_monthly_record": false,
+        "record_note_ja": "11月として過去最高、10月時点で従来の年間最多を更新済み"
+      },
+      "market_context": {
+        "status_summary_ja": "11月は41,100人（前年同月比42.0%増）。ヒンドゥー教の新年休暇に加え、デリー・ムンバイからの新路線で座席供給が増えた。11月として過去最多。",
+        "positive_drivers_ja": [
+          "航空座席数の増加"
+        ],
+        "constraints_ja": [],
+        "aviation_updates_ja": [
+          "デリー～成田線の新規就航（2026年1月）",
+          "ムンバイ～羽田線の新規就航（2026年6月）"
+        ],
+        "demand_events_ja": [
+          "ヒンドゥー教の新年休暇"
+        ],
+        "policy_or_regulation_notes_ja": [],
+        "special_notes_ja": [
+          "10月時点で従来の年間最多を更新済み。"
+        ]
+      },
+      "dashboard_tags": [
+        "record_high",
+        "strong_growth",
+        "aviation_increase",
+        "new_route",
+        "holiday_effect"
+      ]
+    },
+    {
+      "market_key": "AU",
+      "name_ja": "豪州",
+      "name_en": "Australia",
+      "region_ja": "豪州",
+      "region_en": "Australia",
+      "is_region_aggregate": false,
+      "visitor_arrivals": {
+        "month": {
+          "period": "2026-11",
+          "current_year": 2026,
+          "current_value": 87400,
+          "comparison_year": 2025,
+          "comparison_value": 85631,
+          "change_pct_vs_comparison_year": 2.1,
+          "comparison_type": "year_over_year",
+          "share_of_total_current_pct": 2.41,
+          "data_status": "preliminary_estimate"
+        },
+        "cumulative": {
+          "period": "2026-01_2026-11",
+          "current_year": 2026,
+          "current_value": 961400,
+          "comparison_year": 2025,
+          "comparison_value": 937067,
+          "change_pct_vs_comparison_year": 2.6,
+          "comparison_type": "year_over_year",
+          "share_of_total_current_pct": 2.51,
+          "data_status": "preliminary_estimate"
+        }
+      },
+      "record": {
+        "april_record": false,
+        "month_record": true,
+        "all_time_monthly_record": false,
+        "record_note_ja": "11月として過去最高"
+      },
+      "market_context": {
+        "status_summary_ja": "11月は87,400人（前年同月比2.1%増）。秋の訪日需要と日本旅行の人気に、パース発の増便が加わった。11月として過去最多。",
+        "positive_drivers_ja": [
+          "訪日人気の継続",
+          "秋の訪日需要",
+          "航空座席数の増加"
+        ],
+        "constraints_ja": [],
+        "aviation_updates_ja": [
+          "パース～成田線の増便"
+        ],
+        "demand_events_ja": [],
+        "policy_or_regulation_notes_ja": [],
+        "special_notes_ja": []
+      },
+      "dashboard_tags": [
+        "record_high",
+        "aviation_increase",
+        "continued_japan_popularity"
+      ]
+    },
+    {
+      "market_key": "US",
+      "name_ja": "米国",
+      "name_en": "U.S.A.",
+      "region_ja": "北米",
+      "region_en": "North America",
+      "is_region_aggregate": false,
+      "visitor_arrivals": {
+        "month": {
+          "period": "2026-11",
+          "current_year": 2026,
+          "current_value": 323000,
+          "comparison_year": 2025,
+          "comparison_value": 302547,
+          "change_pct_vs_comparison_year": 6.8,
+          "comparison_type": "year_over_year",
+          "share_of_total_current_pct": 8.91,
+          "data_status": "preliminary_estimate"
+        },
+        "cumulative": {
+          "period": "2026-01_2026-11",
+          "current_year": 2026,
+          "current_value": 3197300,
+          "comparison_year": 2025,
+          "comparison_value": 3036116,
+          "change_pct_vs_comparison_year": 5.3,
+          "comparison_type": "year_over_year",
+          "share_of_total_current_pct": 8.36,
+          "data_status": "preliminary_estimate"
+        }
+      },
+      "record": {
+        "april_record": false,
+        "month_record": true,
+        "all_time_monthly_record": false,
+        "record_note_ja": "11月として過去最高"
+      },
+      "market_context": {
+        "status_summary_ja": "11月は323,000人（前年同月比6.8%増）。秋の訪日需要と日本旅行の人気に加え、祝日も追い風になった。11月として過去最多。",
+        "positive_drivers_ja": [
+          "訪日人気の継続",
+          "秋の訪日需要"
+        ],
+        "constraints_ja": [],
+        "aviation_updates_ja": [],
+        "demand_events_ja": [
+          "祝日"
+        ],
+        "policy_or_regulation_notes_ja": [],
+        "special_notes_ja": []
+      },
+      "dashboard_tags": [
+        "record_high",
+        "moderate_growth",
+        "holiday_effect",
+        "continued_japan_popularity"
+      ]
+    },
+    {
+      "market_key": "CA",
+      "name_ja": "カナダ",
+      "name_en": "Canada",
+      "region_ja": "北米",
+      "region_en": "North America",
+      "is_region_aggregate": false,
+      "visitor_arrivals": {
+        "month": {
+          "period": "2026-11",
+          "current_year": 2026,
+          "current_value": 61900,
+          "comparison_year": 2025,
+          "comparison_value": 62493,
+          "change_pct_vs_comparison_year": -0.9,
+          "comparison_type": "year_over_year",
+          "share_of_total_current_pct": 1.71,
+          "data_status": "preliminary_estimate"
+        },
+        "cumulative": {
+          "period": "2026-01_2026-11",
+          "current_year": 2026,
+          "current_value": 654700,
+          "comparison_year": 2025,
+          "comparison_value": 630816,
+          "change_pct_vs_comparison_year": 3.8,
+          "comparison_type": "year_over_year",
+          "share_of_total_current_pct": 1.71,
+          "data_status": "preliminary_estimate"
+        }
+      },
+      "record": {
+        "april_record": false,
+        "month_record": false,
+        "all_time_monthly_record": false,
+        "record_note_ja": null
+      },
+      "market_context": {
+        "status_summary_ja": "11月は61,900人（前年同月比0.9%減）。秋の訪日需要はあったものの、祝日の並びとクルーズ寄港の減少が響いた。",
+        "positive_drivers_ja": [
+          "訪日人気の継続",
+          "秋の訪日需要"
+        ],
+        "constraints_ja": [
+          "前年より旅行に向かない祝日の配置",
+          "クルーズ船の寄港減少"
+        ],
+        "aviation_updates_ja": [],
+        "demand_events_ja": [
+          "祝日の並び"
+        ],
+        "policy_or_regulation_notes_ja": [],
+        "special_notes_ja": []
+      },
+      "dashboard_tags": [
+        "decline",
+        "holiday_effect",
+        "continued_japan_popularity"
+      ]
+    },
+    {
+      "market_key": "MX",
+      "name_ja": "メキシコ",
+      "name_en": "Mexico",
+      "region_ja": "北米",
+      "region_en": "North America",
+      "is_region_aggregate": false,
+      "visitor_arrivals": {
+        "month": {
+          "period": "2026-11",
+          "current_year": 2026,
+          "current_value": 22700,
+          "comparison_year": 2025,
+          "comparison_value": 20728,
+          "change_pct_vs_comparison_year": 9.5,
+          "comparison_type": "year_over_year",
+          "share_of_total_current_pct": 0.63,
+          "data_status": "preliminary_estimate"
+        },
+        "cumulative": {
+          "period": "2026-01_2026-11",
+          "current_year": 2026,
+          "current_value": 226700,
+          "comparison_year": 2025,
+          "comparison_value": 183423,
+          "change_pct_vs_comparison_year": 23.6,
+          "comparison_type": "year_over_year",
+          "share_of_total_current_pct": 0.59,
+          "data_status": "preliminary_estimate"
+        }
+      },
+      "record": {
+        "april_record": false,
+        "month_record": true,
+        "all_time_monthly_record": false,
+        "record_note_ja": "11月として過去最高、10月時点で従来の年間最多を更新済み"
+      },
+      "market_context": {
+        "status_summary_ja": "11月は22,700人（前年同月比9.5%増）。秋の訪日需要に、祝日と根強い訪日人気が重なった。11月として過去最多。",
+        "positive_drivers_ja": [
+          "訪日人気の継続",
+          "秋の訪日需要"
+        ],
+        "constraints_ja": [],
+        "aviation_updates_ja": [],
+        "demand_events_ja": [
+          "祝日"
+        ],
+        "policy_or_regulation_notes_ja": [],
+        "special_notes_ja": [
+          "10月時点で従来の年間最多を更新済み。"
+        ]
+      },
+      "dashboard_tags": [
+        "record_high",
+        "moderate_growth",
+        "holiday_effect",
+        "continued_japan_popularity"
+      ]
+    },
+    {
+      "market_key": "GB",
+      "name_ja": "英国",
+      "name_en": "United Kingdom",
+      "region_ja": "欧州",
+      "region_en": "Europe",
+      "is_region_aggregate": false,
+      "visitor_arrivals": {
+        "month": {
+          "period": "2026-11",
+          "current_year": 2026,
+          "current_value": 51100,
+          "comparison_year": 2025,
+          "comparison_value": 45123,
+          "change_pct_vs_comparison_year": 13.2,
+          "comparison_type": "year_over_year",
+          "share_of_total_current_pct": 1.41,
+          "data_status": "preliminary_estimate"
+        },
+        "cumulative": {
+          "period": "2026-01_2026-11",
+          "current_year": 2026,
+          "current_value": 530200,
+          "comparison_year": 2025,
+          "comparison_value": 500410,
+          "change_pct_vs_comparison_year": 6.0,
+          "comparison_type": "year_over_year",
+          "share_of_total_current_pct": 1.39,
+          "data_status": "preliminary_estimate"
+        }
+      },
+      "record": {
+        "april_record": false,
+        "month_record": true,
+        "all_time_monthly_record": false,
+        "record_note_ja": "11月として過去最高"
+      },
+      "market_context": {
+        "status_summary_ja": "11月は51,100人（前年同月比13.2%増）。根強い訪日人気に、秋の旅行需要が加わった。11月として過去最多。",
+        "positive_drivers_ja": [
+          "訪日人気の継続",
+          "秋の訪日需要"
+        ],
+        "constraints_ja": [],
+        "aviation_updates_ja": [],
+        "demand_events_ja": [],
+        "policy_or_regulation_notes_ja": [],
+        "special_notes_ja": []
+      },
+      "dashboard_tags": [
+        "record_high",
+        "moderate_growth",
+        "continued_japan_popularity"
+      ]
+    },
+    {
+      "market_key": "FR",
+      "name_ja": "フランス",
+      "name_en": "France",
+      "region_ja": "欧州",
+      "region_en": "Europe",
+      "is_region_aggregate": false,
+      "visitor_arrivals": {
+        "month": {
+          "period": "2026-11",
+          "current_year": 2026,
+          "current_value": 42900,
+          "comparison_year": 2025,
+          "comparison_value": 41392,
+          "change_pct_vs_comparison_year": 3.6,
+          "comparison_type": "year_over_year",
+          "share_of_total_current_pct": 1.18,
+          "data_status": "preliminary_estimate"
+        },
+        "cumulative": {
+          "period": "2026-01_2026-11",
+          "current_year": 2026,
+          "current_value": 460500,
+          "comparison_year": 2025,
+          "comparison_value": 431571,
+          "change_pct_vs_comparison_year": 6.7,
+          "comparison_type": "year_over_year",
+          "share_of_total_current_pct": 1.20,
+          "data_status": "preliminary_estimate"
+        }
+      },
+      "record": {
+        "april_record": false,
+        "month_record": true,
+        "all_time_monthly_record": false,
+        "record_note_ja": "11月として過去最高、1～11月累計で従来の年間最多を更新"
+      },
+      "market_context": {
+        "status_summary_ja": "11月は42,900人（前年同月比3.6%増）。訪日旅行の人気が続き、秋の需要も上乗せされた。11月として過去最多。",
+        "positive_drivers_ja": [
+          "訪日人気の継続",
+          "秋の訪日需要"
+        ],
+        "constraints_ja": [],
+        "aviation_updates_ja": [],
+        "demand_events_ja": [],
+        "policy_or_regulation_notes_ja": [],
+        "special_notes_ja": [
+          "1～11月累計で従来の年間最多を更新。"
+        ]
+      },
+      "dashboard_tags": [
+        "record_high",
+        "continued_japan_popularity"
+      ]
+    },
+    {
+      "market_key": "DE",
+      "name_ja": "ドイツ",
+      "name_en": "Germany",
+      "region_ja": "欧州",
+      "region_en": "Europe",
+      "is_region_aggregate": false,
+      "visitor_arrivals": {
+        "month": {
+          "period": "2026-11",
+          "current_year": 2026,
+          "current_value": 37500,
+          "comparison_year": 2025,
+          "comparison_value": 33687,
+          "change_pct_vs_comparison_year": 11.3,
+          "comparison_type": "year_over_year",
+          "share_of_total_current_pct": 1.03,
+          "data_status": "preliminary_estimate"
+        },
+        "cumulative": {
+          "period": "2026-01_2026-11",
+          "current_year": 2026,
+          "current_value": 427000,
+          "comparison_year": 2025,
+          "comparison_value": 409102,
+          "change_pct_vs_comparison_year": 4.4,
+          "comparison_type": "year_over_year",
+          "share_of_total_current_pct": 1.12,
+          "data_status": "preliminary_estimate"
+        }
+      },
+      "record": {
+        "april_record": false,
+        "month_record": true,
+        "all_time_monthly_record": false,
+        "record_note_ja": "11月として過去最高"
+      },
+      "market_context": {
+        "status_summary_ja": "11月は37,500人（前年同月比11.3%増）。秋の訪日需要と根強い訪日人気が追い風になった。11月として過去最多。",
+        "positive_drivers_ja": [
+          "訪日人気の継続",
+          "秋の訪日需要"
+        ],
+        "constraints_ja": [],
+        "aviation_updates_ja": [],
+        "demand_events_ja": [],
+        "policy_or_regulation_notes_ja": [],
+        "special_notes_ja": []
+      },
+      "dashboard_tags": [
+        "record_high",
+        "moderate_growth",
+        "continued_japan_popularity"
+      ]
+    },
+    {
+      "market_key": "IT",
+      "name_ja": "イタリア",
+      "name_en": "Italy",
+      "region_ja": "欧州",
+      "region_en": "Europe",
+      "is_region_aggregate": false,
+      "visitor_arrivals": {
+        "month": {
+          "period": "2026-11",
+          "current_year": 2026,
+          "current_value": 33100,
+          "comparison_year": 2025,
+          "comparison_value": 30375,
+          "change_pct_vs_comparison_year": 9.0,
+          "comparison_type": "year_over_year",
+          "share_of_total_current_pct": 0.91,
+          "data_status": "preliminary_estimate"
+        },
+        "cumulative": {
+          "period": "2026-01_2026-11",
+          "current_year": 2026,
+          "current_value": 301800,
+          "comparison_year": 2025,
+          "comparison_value": 287664,
+          "change_pct_vs_comparison_year": 4.9,
+          "comparison_type": "year_over_year",
+          "share_of_total_current_pct": 0.79,
+          "data_status": "preliminary_estimate"
+        }
+      },
+      "record": {
+        "april_record": false,
+        "month_record": true,
+        "all_time_monthly_record": false,
+        "record_note_ja": "11月として過去最高"
+      },
+      "market_context": {
+        "status_summary_ja": "11月は33,100人（前年同月比9.0%増）。海外旅行需要が落ち着く11月でも、日本旅行の人気が続いた。11月として過去最多。",
+        "positive_drivers_ja": [
+          "訪日人気の継続"
+        ],
+        "constraints_ja": [
+          "海外旅行需要が落ち着く時期"
+        ],
+        "aviation_updates_ja": [],
+        "demand_events_ja": [],
+        "policy_or_regulation_notes_ja": [],
+        "special_notes_ja": []
+      },
+      "dashboard_tags": [
+        "record_high",
+        "moderate_growth",
+        "continued_japan_popularity"
+      ]
+    },
+    {
+      "market_key": "ES",
+      "name_ja": "スペイン",
+      "name_en": "Spain",
+      "region_ja": "欧州",
+      "region_en": "Europe",
+      "is_region_aggregate": false,
+      "visitor_arrivals": {
+        "month": {
+          "period": "2026-11",
+          "current_year": 2026,
+          "current_value": 26600,
+          "comparison_year": 2025,
+          "comparison_value": 24213,
+          "change_pct_vs_comparison_year": 9.9,
+          "comparison_type": "year_over_year",
+          "share_of_total_current_pct": 0.73,
+          "data_status": "preliminary_estimate"
+        },
+        "cumulative": {
+          "period": "2026-01_2026-11",
+          "current_year": 2026,
+          "current_value": 252600,
+          "comparison_year": 2025,
+          "comparison_value": 231969,
+          "change_pct_vs_comparison_year": 8.9,
+          "comparison_type": "year_over_year",
+          "share_of_total_current_pct": 0.66,
+          "data_status": "preliminary_estimate"
+        }
+      },
+      "record": {
+        "april_record": false,
+        "month_record": true,
+        "all_time_monthly_record": false,
+        "record_note_ja": "11月として過去最高、1～11月累計で従来の年間最多を更新"
+      },
+      "market_context": {
+        "status_summary_ja": "11月は26,600人（前年同月比9.9%増）。海外旅行の閑散期だったが、訪日への関心は根強かった。11月として過去最多。",
+        "positive_drivers_ja": [
+          "訪日人気の継続"
+        ],
+        "constraints_ja": [
+          "海外旅行需要が落ち着く時期"
+        ],
+        "aviation_updates_ja": [],
+        "demand_events_ja": [],
+        "policy_or_regulation_notes_ja": [],
+        "special_notes_ja": [
+          "1～11月累計で従来の年間最多を更新。"
+        ]
+      },
+      "dashboard_tags": [
+        "record_high",
+        "moderate_growth",
+        "continued_japan_popularity"
+      ]
+    },
+    {
+      "market_key": "RU",
+      "name_ja": "ロシア",
+      "name_en": "Russia",
+      "region_ja": "欧州",
+      "region_en": "Europe",
+      "is_region_aggregate": false,
+      "visitor_arrivals": {
+        "month": {
+          "period": "2026-11",
+          "current_year": 2026,
+          "current_value": 29300,
+          "comparison_year": 2025,
+          "comparison_value": 27397,
+          "change_pct_vs_comparison_year": 6.9,
+          "comparison_type": "year_over_year",
+          "share_of_total_current_pct": 0.81,
+          "data_status": "preliminary_estimate"
+        },
+        "cumulative": {
+          "period": "2026-01_2026-11",
+          "current_year": 2026,
+          "current_value": 217400,
+          "comparison_year": 2025,
+          "comparison_value": 186625,
+          "change_pct_vs_comparison_year": 16.5,
+          "comparison_type": "year_over_year",
+          "share_of_total_current_pct": 0.57,
+          "data_status": "preliminary_estimate"
+        }
+      },
+      "record": {
+        "april_record": false,
+        "month_record": true,
+        "all_time_monthly_record": false,
+        "record_note_ja": "11月として過去最高、1～11月累計で従来の年間最多を更新"
+      },
+      "market_context": {
+        "status_summary_ja": "11月は29,300人（前年同月比6.9%増）。各国の対ロ制裁の影響が残る一方、日本旅行の人気と秋の需要が増加を支えた。11月として過去最多。",
+        "positive_drivers_ja": [
+          "訪日人気の継続",
+          "秋の訪日需要"
+        ],
+        "constraints_ja": [
+          "ウクライナ侵攻を受けた各国の対ロ制裁の影響"
+        ],
+        "aviation_updates_ja": [],
+        "demand_events_ja": [],
+        "policy_or_regulation_notes_ja": [
+          "各国による対ロ制裁の影響が継続"
+        ],
+        "special_notes_ja": [
+          "1～11月累計で従来の年間最多を更新。"
+        ]
+      },
+      "dashboard_tags": [
+        "record_high",
+        "moderate_growth",
+        "geopolitical_risk",
+        "regulatory_constraint",
+        "continued_japan_popularity"
+      ]
+    },
+    {
+      "market_key": "NORDIC",
+      "name_ja": "北欧地域",
+      "name_en": "Nordic Countries",
+      "region_ja": "北欧地域",
+      "region_en": "Nordic Countries",
+      "is_region_aggregate": true,
+      "visitor_arrivals": {
+        "month": {
+          "period": "2026-11",
+          "current_year": 2026,
+          "current_value": 19100,
+          "comparison_year": 2025,
+          "comparison_value": 15676,
+          "change_pct_vs_comparison_year": 21.8,
+          "comparison_type": "year_over_year",
+          "share_of_total_current_pct": 0.53,
+          "data_status": "preliminary_estimate"
+        },
+        "cumulative": {
+          "period": "2026-01_2026-11",
+          "current_year": 2026,
+          "current_value": 203400,
+          "comparison_year": 2025,
+          "comparison_value": 179573,
+          "change_pct_vs_comparison_year": 13.3,
+          "comparison_type": "year_over_year",
+          "share_of_total_current_pct": 0.53,
+          "data_status": "preliminary_estimate"
+        }
+      },
+      "record": {
+        "april_record": false,
+        "month_record": true,
+        "all_time_monthly_record": false,
+        "record_note_ja": "11月として過去最高、1～11月累計で従来の年間最多を更新"
+      },
+      "market_context": {
+        "status_summary_ja": "11月は19,100人（前年同月比21.8%増）。秋の訪日需要と根強い人気に、一部路線の増便が加わった。11月として過去最多。",
+        "positive_drivers_ja": [
+          "訪日人気の継続",
+          "秋の訪日需要",
+          "一部航空路線の増便"
+        ],
+        "constraints_ja": [],
+        "aviation_updates_ja": [
+          "一部航空路線の増便"
+        ],
+        "demand_events_ja": [],
+        "policy_or_regulation_notes_ja": [],
+        "special_notes_ja": [
+          "スウェーデン、デンマーク、ノルウェー、フィンランドの合算。",
+          "1～11月累計で従来の年間最多を更新。"
+        ]
+      },
+      "dashboard_tags": [
+        "record_high",
+        "moderate_growth",
+        "aviation_increase",
+        "continued_japan_popularity"
+      ]
+    },
+    {
+      "market_key": "ME",
+      "name_ja": "中東地域",
+      "name_en": "Middle East",
+      "region_ja": "中東地域",
+      "region_en": "Middle East",
+      "is_region_aggregate": true,
+      "visitor_arrivals": {
+        "month": {
+          "period": "2026-11",
+          "current_year": 2026,
+          "current_value": 35800,
+          "comparison_year": 2025,
+          "comparison_value": 28102,
+          "change_pct_vs_comparison_year": 27.4,
+          "comparison_type": "year_over_year",
+          "share_of_total_current_pct": 0.99,
+          "data_status": "preliminary_estimate"
+        },
+        "cumulative": {
+          "period": "2026-01_2026-11",
+          "current_year": 2026,
+          "current_value": 287900,
+          "comparison_year": 2025,
+          "comparison_value": 239786,
+          "change_pct_vs_comparison_year": 20.1,
+          "comparison_type": "year_over_year",
+          "share_of_total_current_pct": 0.75,
+          "data_status": "preliminary_estimate"
+        }
+      },
+      "record": {
+        "april_record": false,
+        "month_record": true,
+        "all_time_monthly_record": false,
+        "record_note_ja": "11月として過去最高、1～11月累計で従来の年間最多を更新"
+      },
+      "market_context": {
+        "status_summary_ja": "11月は35,800人（前年同月比27.4%増）。トルコの学校休暇とドバイ発の増便などが、根強い訪日人気を後押しした。11月として過去最多。",
+        "positive_drivers_ja": [
+          "訪日人気の継続",
+          "航空座席数の増加"
+        ],
+        "constraints_ja": [],
+        "aviation_updates_ja": [
+          "ドバイ～成田線の増便"
+        ],
+        "demand_events_ja": [
+          "トルコの学校休暇"
+        ],
+        "policy_or_regulation_notes_ja": [],
+        "special_notes_ja": [
+          "イスラエル、トルコ、GCC6か国の合算。",
+          "1～11月累計で従来の年間最多を更新。"
+        ]
+      },
+      "dashboard_tags": [
+        "record_high",
+        "strong_growth",
+        "aviation_increase",
+        "holiday_effect",
+        "continued_japan_popularity"
+      ]
+    },
+    {
+      "market_key": "OTHERS",
+      "name_ja": "その他",
+      "name_en": "Others",
+      "region_ja": "その他",
+      "region_en": "Others",
+      "is_region_aggregate": true,
+      "visitor_arrivals": {
+        "month": {
+          "period": "2026-11",
+          "current_year": 2026,
+          "current_value": 172100,
+          "comparison_year": 2025,
+          "comparison_value": 156333,
+          "change_pct_vs_comparison_year": 10.1,
+          "comparison_type": "year_over_year",
+          "share_of_total_current_pct": 4.75,
+          "data_status": "preliminary_estimate"
+        },
+        "cumulative": {
+          "period": "2026-01_2026-11",
+          "current_year": 2026,
+          "current_value": 1847300,
+          "comparison_year": 2025,
+          "comparison_value": 1723376,
+          "change_pct_vs_comparison_year": 7.2,
+          "comparison_type": "year_over_year",
+          "share_of_total_current_pct": 4.83,
+          "data_status": "preliminary_estimate"
+        }
+      },
+      "record": {
+        "april_record": false,
+        "month_record": false,
+        "all_time_monthly_record": false,
+        "record_note_ja": null
+      },
+      "market_context": {
+        "status_summary_ja": "その他は11月が172,100人（前年同月比10.1%増）、1～11月累計が1,847,300人（前年同期比7.2%増）。",
+        "positive_drivers_ja": [],
+        "constraints_ja": [],
+        "aviation_updates_ja": [],
+        "demand_events_ja": [],
+        "policy_or_regulation_notes_ja": [],
+        "special_notes_ja": [
+          "複数市場の合算区分。原資料に個別の市場概況はない。"
+        ]
+      },
+      "dashboard_tags": [
+        "moderate_growth"
+      ]
+    }
+  ],
+  "dashboard_hints": {
+    "primary_metric": "visitor_arrivals.month.current_value",
+    "comparison_metric": "visitor_arrivals.month.change_pct_vs_comparison_year",
+    "context_metric": "market_context.status_summary_ja",
+    "group_by": [
+      "region_ja",
+      "market_key"
+    ],
+    "suggested_charts": [
+      "国・地域別の月次訪日外客数ランキング",
+      "国・地域別の前年同月比または2019年同月比",
+      "地域別の回復・増減状況",
+      "航空便・休暇・規制要因の一覧",
+      "過去最高を記録した市場のハイライト"
+    ]
+  },
+  "quality_checks": {
+    "has_country_table": true,
+    "has_market_context": true,
+    "missing_context_markets": [
+      "OTHERS"
+    ],
+    "warnings": [
+      "2026年11月の国・地域別数値はJNTOの推計値であり、暫定値とは異なる。",
+      "その他は数値表にあるが、市場別概況に個別の記載はない。",
+      "北欧地域と中東地域は複数国の集計区分であり、その他とともに表の独立した行として一度だけ集計する。",
+      "全国と17市場で11月としての最多。全月を通じた単月最多の市場はなし（JNTO国籍/月別表で照合）。",
+      "2026年1～11月の全国累計は公表値38,266,500人を採用。全国表の掲載月を合算すると38,266,496人で、4人の差がある。",
+      "24市場（その他を含む）の合計は、前年・当年とも月次および累計の公表総数と一致した。"
+    ]
+  }
+}
