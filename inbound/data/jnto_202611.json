@@ -54,7 +54,7 @@
     },
     "headline_summary_ja": "2026年11月の訪日外客数は3,623,300人（前年同月比3.0%増）で、11月として過去最多。17市場で11月の最多を記録した。1～11月累計は38,266,500人（前年同期比2.0%減）。",
     "overall_context_ja": [
-      "10月に続く紅葉シーズンと、東南アジアの一部市場の祝日需要が訪日を下支えした。",
+      "全国の需要要因：紅葉シーズンが10月から続き、東南アジアの一部市場では祝日需要も見られた。紅葉はJNTOの全国概況での記載で、各市場の個別要因とは区別した。",
       "韓国の1～11月累計は10,266,200人。2025年の年間最多を超え、単独市場として初めて1,000万人を突破した。",
       "台湾・フランスなど7市場が、1～11月累計で従来の年間最多を新たに更新した。インドとメキシコは10月時点で更新済み。",
       "JNTOは2026年3月策定の第5次観光立国推進基本計画に沿い、リピーターを含む旅行者数、旅行消費額、地方部の延べ宿泊者数などの目標に向けて市場分析とプロモーションを進める。"
@@ -120,9 +120,10 @@
         ]
       },
       "dashboard_tags": [
+        "航空座席増",
+        "年間最多更新",
         "record_high",
         "moderate_growth",
-        "aviation_increase",
         "continued_japan_popularity"
       ]
     },
@@ -173,13 +174,17 @@
         "aviation_updates_ja": [
           "航空便の減便"
         ],
-        "demand_events_ja": [],
+        "demand_events_ja": [
+          "訪日需要が落ち着く時期"
+        ],
         "policy_or_regulation_notes_ja": [
           "中国政府が2025年11月以降、対日渡航を避けるよう繰り返し注意喚起"
         ],
         "special_notes_ja": []
       },
       "dashboard_tags": [
+        "渡航注意喚起",
+        "訪日需要の閑散期",
         "severe_decline",
         "seat_capacity_decline",
         "regulatory_constraint"
@@ -239,9 +244,10 @@
         ]
       },
       "dashboard_tags": [
+        "航空座席増",
+        "年間最多更新",
         "record_high",
         "moderate_growth",
-        "aviation_increase",
         "continued_japan_popularity"
       ]
     },
@@ -298,8 +304,9 @@
         "special_notes_ja": []
       },
       "dashboard_tags": [
+        "クルーズ寄港",
+        "航空座席増",
         "moderate_growth",
-        "aviation_increase",
         "continued_japan_popularity"
       ]
     },
@@ -353,6 +360,8 @@
         "special_notes_ja": []
       },
       "dashboard_tags": [
+        "航空券高騰",
+        "中国旅行人気",
         "decline",
         "geopolitical_risk"
       ]
@@ -412,6 +421,8 @@
         "special_notes_ja": []
       },
       "dashboard_tags": [
+        "学校休暇",
+        "祝日",
         "moderate_growth",
         "aviation_increase",
         "route_resumption",
@@ -475,6 +486,8 @@
         "special_notes_ja": []
       },
       "dashboard_tags": [
+        "学校休暇",
+        "祝日",
         "record_high",
         "strong_growth",
         "aviation_increase",
@@ -534,9 +547,10 @@
         "special_notes_ja": []
       },
       "dashboard_tags": [
+        "航空券高騰",
+        "continued_japan_popularity",
         "record_high",
-        "geopolitical_risk",
-        "continued_japan_popularity"
+        "geopolitical_risk"
       ]
     },
     {
@@ -591,6 +605,8 @@
         "special_notes_ja": []
       },
       "dashboard_tags": [
+        "マニラ特別休日",
+        "祝日",
         "record_high",
         "moderate_growth",
         "holiday_effect",
@@ -653,8 +669,10 @@
         ]
       },
       "dashboard_tags": [
-        "decline",
         "new_route",
+        "航空券高騰",
+        "decline",
+        "中国旅行人気",
         "geopolitical_risk"
       ]
     },
@@ -714,10 +732,11 @@
         ]
       },
       "dashboard_tags": [
+        "ヒンドゥー教の新年休暇",
+        "new_route",
         "record_high",
         "strong_growth",
         "aviation_increase",
-        "new_route",
         "holiday_effect"
       ]
     },
@@ -769,13 +788,16 @@
         "aviation_updates_ja": [
           "パース～成田線の増便"
         ],
-        "demand_events_ja": [],
+        "demand_events_ja": [
+          "秋に訪日需要が高まる時期"
+        ],
         "policy_or_regulation_notes_ja": [],
         "special_notes_ja": []
       },
       "dashboard_tags": [
-        "record_high",
+        "秋の訪日需要",
         "aviation_increase",
+        "record_high",
         "continued_japan_popularity"
       ]
     },
@@ -825,12 +847,15 @@
         "constraints_ja": [],
         "aviation_updates_ja": [],
         "demand_events_ja": [
+          "秋に訪日需要が高まる時期",
           "祝日"
         ],
         "policy_or_regulation_notes_ja": [],
         "special_notes_ja": []
       },
       "dashboard_tags": [
+        "秋の訪日需要",
+        "祝日",
         "record_high",
         "moderate_growth",
         "holiday_effect",
@@ -886,13 +911,17 @@
         ],
         "aviation_updates_ja": [],
         "demand_events_ja": [
+          "秋に訪日需要が高まる時期",
           "祝日の並び"
         ],
         "policy_or_regulation_notes_ja": [],
         "special_notes_ja": []
       },
       "dashboard_tags": [
+        "祝日の並び",
         "decline",
+        "クルーズ寄港減",
+        "秋の訪日需要",
         "holiday_effect",
         "continued_japan_popularity"
       ]
@@ -943,6 +972,7 @@
         "constraints_ja": [],
         "aviation_updates_ja": [],
         "demand_events_ja": [
+          "秋に訪日需要が高まる時期",
           "祝日"
         ],
         "policy_or_regulation_notes_ja": [],
@@ -951,6 +981,8 @@
         ]
       },
       "dashboard_tags": [
+        "秋の訪日需要",
+        "祝日",
         "record_high",
         "moderate_growth",
         "holiday_effect",
@@ -1002,14 +1034,17 @@
         ],
         "constraints_ja": [],
         "aviation_updates_ja": [],
-        "demand_events_ja": [],
+        "demand_events_ja": [
+          "秋に訪日需要が高まる時期"
+        ],
         "policy_or_regulation_notes_ja": [],
         "special_notes_ja": []
       },
       "dashboard_tags": [
+        "秋の訪日需要",
+        "continued_japan_popularity",
         "record_high",
-        "moderate_growth",
-        "continued_japan_popularity"
+        "moderate_growth"
       ]
     },
     {
@@ -1057,13 +1092,17 @@
         ],
         "constraints_ja": [],
         "aviation_updates_ja": [],
-        "demand_events_ja": [],
+        "demand_events_ja": [
+          "秋に訪日需要が高まる時期"
+        ],
         "policy_or_regulation_notes_ja": [],
         "special_notes_ja": [
           "1～11月累計で従来の年間最多を更新。"
         ]
       },
       "dashboard_tags": [
+        "秋の訪日需要",
+        "年間最多更新",
         "record_high",
         "continued_japan_popularity"
       ]
@@ -1113,14 +1152,17 @@
         ],
         "constraints_ja": [],
         "aviation_updates_ja": [],
-        "demand_events_ja": [],
+        "demand_events_ja": [
+          "秋に訪日需要が高まる時期"
+        ],
         "policy_or_regulation_notes_ja": [],
         "special_notes_ja": []
       },
       "dashboard_tags": [
+        "秋の訪日需要",
+        "continued_japan_popularity",
         "record_high",
-        "moderate_growth",
-        "continued_japan_popularity"
+        "moderate_growth"
       ]
     },
     {
@@ -1169,14 +1211,17 @@
           "海外旅行需要が落ち着く時期"
         ],
         "aviation_updates_ja": [],
-        "demand_events_ja": [],
+        "demand_events_ja": [
+          "11月は海外旅行需要が落ち着く時期"
+        ],
         "policy_or_regulation_notes_ja": [],
         "special_notes_ja": []
       },
       "dashboard_tags": [
+        "海外旅行の閑散期",
+        "continued_japan_popularity",
         "record_high",
-        "moderate_growth",
-        "continued_japan_popularity"
+        "moderate_growth"
       ]
     },
     {
@@ -1225,13 +1270,17 @@
           "海外旅行需要が落ち着く時期"
         ],
         "aviation_updates_ja": [],
-        "demand_events_ja": [],
+        "demand_events_ja": [
+          "11月は海外旅行需要が落ち着く時期"
+        ],
         "policy_or_regulation_notes_ja": [],
         "special_notes_ja": [
           "1～11月累計で従来の年間最多を更新。"
         ]
       },
       "dashboard_tags": [
+        "海外旅行の閑散期",
+        "年間最多更新",
         "record_high",
         "moderate_growth",
         "continued_japan_popularity"
@@ -1284,7 +1333,9 @@
           "ウクライナ侵攻を受けた各国の対ロ制裁の影響"
         ],
         "aviation_updates_ja": [],
-        "demand_events_ja": [],
+        "demand_events_ja": [
+          "秋に訪日需要が高まる時期"
+        ],
         "policy_or_regulation_notes_ja": [
           "各国による対ロ制裁の影響が継続"
         ],
@@ -1293,7 +1344,10 @@
         ]
       },
       "dashboard_tags": [
+        "秋の訪日需要",
         "record_high",
+        "対ロ制裁",
+        "年間最多更新",
         "moderate_growth",
         "geopolitical_risk",
         "regulatory_constraint",
@@ -1348,7 +1402,9 @@
         "aviation_updates_ja": [
           "一部航空路線の増便"
         ],
-        "demand_events_ja": [],
+        "demand_events_ja": [
+          "秋に訪日需要が高まる時期"
+        ],
         "policy_or_regulation_notes_ja": [],
         "special_notes_ja": [
           "スウェーデン、デンマーク、ノルウェー、フィンランドの合算。",
@@ -1356,9 +1412,11 @@
         ]
       },
       "dashboard_tags": [
+        "秋の訪日需要",
         "record_high",
-        "moderate_growth",
         "aviation_increase",
+        "年間最多更新",
+        "moderate_growth",
         "continued_japan_popularity"
       ]
     },
@@ -1419,9 +1477,11 @@
         ]
       },
       "dashboard_tags": [
+        "学校休暇",
         "record_high",
-        "strong_growth",
         "aviation_increase",
+        "年間最多更新",
+        "strong_growth",
         "holiday_effect",
         "continued_japan_popularity"
       ]
